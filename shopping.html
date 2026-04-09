@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let a=new Array(10)
+        a=["milk","bread","Applees"]
+        console.log(a)
+        a.splice(1,1,"Bananas","Eggs")
+        console.log(a)
+        console.log(a.pop())
+        a.sort()
+        console.log(a)
+        console.log(a.indexOf("milk"))
+        console.log(a)
+        a.splice(1,0,"Carrots","Lettuce")
+
+        console.log(a)
+        let b=["Juice","pop"]
+        let con=a.concat(b)
+        let con2=con.concat(con)
+        console.log(con2)
+        let las =con2.lastIndexOf("pop")
+        console.log(las)
+
+        </script>
+</body>
+</html>

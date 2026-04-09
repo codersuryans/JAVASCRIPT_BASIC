@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let item =[];
+        let it1={name:"rice",model:"new",cost:"10/kg",quantity:100}
+        let it2={name:"dal",model:"plain",cost:"100/kg",quantity:50}
+        let it3={name:"oil",model:"ricebran",cost:"190/l",quantity:100}
+        item=[it1,it2,it3];
+        console.log(item);
+        console.log(item[2]["quantity"]);
+         let it4={name:"oil",model:"mustard",cost:"190/l",quantity:100}
+         item.push(it4);
+         item[0]["quantity"]="20";
+         console.log( item[0]["quantity"]);
+         console.log(item[1]["name"]);
+        </script>
+</body>
+</html>

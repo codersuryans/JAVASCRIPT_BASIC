@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let i=0;
+        while(i<10){
+            console.log(i);
+            i++;
+        }
+        let somearr=['Mike','Antal','suryans','rahual','sunny','mukul'];
+        let notfound=true;
+        while(notfound && somearr.length>0){
+            if(somearr[0]==='sunny'){
+                console.log("foun it");
+                notfound=false;
+            }
+            else{
+                somearr.shift();
+            }
+
+        }
+        let nr1=0;
+        let nr2=1;
+        let temp;
+        fibonacciArray=[];
+        while(fibonacciArray.length<25){
+            fibonacciArray.push(nr1);
+            temp=nr1+nr2;
+            nr1=nr2;
+            nr2=temp;
+        } 
+        for( let i=0;i<25;i++){
+            console.log(fibonacciArray[i]);
+        }
+        let number;
+        do{
+            number=prompt("Pls enter a number b/w 0 and 100");
+        }while(!(number>=0 && number<100));
+
+
+        let step=5;
+        let count=0;
+        do{
+            console.log(count)
+            count+=step;
+        }while(count<=100)
+
+        let arr=[]
+        for(let i=0;i<100;i++){
+            arr.push(i);
+        }
+        let arr2=[]
+        for(let i=0;i<100;i=i+2){
+            arr.push(i);
+        }
+        let arrofarray=[];
+        for(let i=0;i<3;i++){
+            arrofarray.push([]);
+            for(let j=0;j<7;j++){
+                arrofarray[i].push(j);
+            }
+        }
+
+        console.table(arrofarray)
+
+        let name=['suryans','john','maxime','bobbi','jair'];
+        for(let i=0;i<name.length;i++){
+            console.log(name[i]);
+        }
+
+
+
+
+        let mywork=[];
+        for(let i=0;i<=10;i++){
+           let ob1="lesson"+(i+1);
+           let st=i%2==0?true:false;
+           let a={name:ob1,status:st};
+           mywork[i]=a;
+        }
+        for(let i=0;i<10;i++){
+            console.log(mywork[i]);
+        }
+
+        let names=["Chantal","suryans","john","bobi","jaka"]
+        for(let i=0;i<names.length;i++){
+          if(names[i].startsWith("j")){
+            delete names[i];
+            continue;
+          }
+          names[i]="hello"+names[i];
+        }
+        console.log(names);
+
+        let name1=["Chantal","suryans","john","bobi","jaka"]
+        for(let i=0;i<name1.length;i++){
+            name1.push("...");
+        }
+
+        for(let name of name1){
+            console.log(name);
+        }
+
+
+        let mytable=[];
+        let temp1=[];
+        let row=3;
+        let col=3;
+        let count1=0;
+        for(let i=0;i<row;i++){
+            for(letj=0;j<col;j++){
+                temp1.push(count1);
+                count1++;
+            }
+        }
+        mytable.push(temp1);
+        console.table(mytable)
+        </script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    let x=34;
+    console.log(isNaN(x));
+    console.log(!isNaN(x));
+    let str="hi"
+    console.log(isNaN(str));
+
+    let x1=3;
+    let str1="finite";
+    console.log(isFinite(x1));
+    console.log(isFinite(str1));
+
+    let x2=3;
+    let str3="integer";
+    console.log(Number.isInteger(x2));
+    
+    let xn=1.23456;
+    let newx=xn.toFixed(2);
+        let nx=xn.toPrecision(2);
+        console.log(nx);
+        console.log(newx);
+        let res=Math.sqrt(64);
+        console.log(res)
+        let hig=Math.max("hi",3,"bye");
+        console.log(hig)
+        let rse2=Math.pow(5,3);
+        console.log(rse2)
+        let g=6.78
+        let y=9.78
+        console.log("X",g,"become",Math.round(x));
+        console.log("Y:",y,"become",Math.round(y));
+
+        let negX=-g;
+        let negY=-y;
+        console.log("negative X:",g,"becomes",Math.ceil(negX));
+        console.log("negative y :",y,"become",Math.ceil(negY));
+        console.log("X:",x,"beome ",Math.trunc(g));
+        let gh=2;
+        let exp=Math.exp(gh);
+        console.log("Exp:",exp);
+        let log=Math.log(exp);
+        console.log("log",log);
+
+        let uri="suryans is good ";
+        let encoder=encodeURI(uri);
+        console.log("Encoder :",encoder);
+        let decoder=decodeURI(uri);
+        console.log("decoder ",decoder)
+
+
+        let ur="suryans ! @ % is kk";
+        let encode=encodeURIComponent(ur);
+        console.log("encoded",encode);
+        let deco=decodeURIComponent(encode);
+        console.log("decode",deco);
+
+
+        
+    </script>
+</body>
+</html>

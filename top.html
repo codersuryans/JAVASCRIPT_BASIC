@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let str="";
+        let v=7;
+        for(let i=0;i<10;i++){
+            if(i==v){
+                break;
+            }
+            str=str+i;
+        }
+        console.log(str);
+
+
+        let a=[];
+        v=10;
+        outer:
+            for(let i=0;i<v+1;i++){
+                let temparr=[];
+               
+                inner:
+                    for(let j=0;j<v+1;j++){
+                         temparr.push(i*j);
+                    }
+                    a.push(temparr);
+            }
+            console.table(a);
+            
+            
+        </script>
+</body>
+</html>

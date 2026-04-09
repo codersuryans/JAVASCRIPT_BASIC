@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let s="hello"
+        console.log(
+            s.concat("there!")
+            .toUpperCase()
+            .replace("THERE","YOU")
+            .concat("you are amazing !")
+    );
+
+
+        let str_line="6";
+        let int_int=parseInt(str_line);
+        console.log("Type of",int_int,"is",typeof int_int)
+        let st="hello"
+        let int1=parseInt(st);
+        console.log(int1)
+
+        let st2="7.4";
+        let flo=parseFloat(st2);
+        console.log("Type of",flo,"is",typeof flo)
+
+        let st5="2.3.4"
+        let ry=parseFloat(st5)
+        console.log(ry,"is",typeof ry)
+
+
+        let b="0b12bb";
+        console.log(parseInt(b));
+
+
+        let a=["grapfruit",4,"hello",5.6,true];
+        function printstuff(element,index){
+            console.log("Printing stuff ",element,"on array position",index);
+
+        }
+        a.forEach(printstuff);
+
+        let b1=["squirel",5,"tu",true];
+        function checkString(element,index){
+            return typeof element === "string";
+        }
+        let filterarr=b1.filter(checkString);
+        console.log(filterarr);
+
+
+        arr=["grape fruit",4,"h",5.6,true];
+        arr.copyWithin(4,0,2)
+        console.log(arr);
+
+
+        let ar=[1,2,3,4];
+        let mapped_a=ar.map(x=>x+1);
+        console.log(mapped_a);
+        
+
+        let bb=["so","bye","bye","love"];
+        console.log(bb.lastIndexOf("bye"));
+        console.log(bb.lastIndexOf("hi"))
+
+        let re="Hello javascript";
+        let arr_res=re.split("");
+        console.log(arr_res);
+
+        let fav="strawberry,watermelon,grapefruit";
+        let a_frui=fav.split(",");
+        console.log(a_frui);
+
+        let lete=['a','b','c'];
+        let x=lete.join();
+        console.log(x);
+
+        console.log(lete.join('-'))
+
+
+        let poem="when bed become beded with roses then the person is not getting jerk to work";
+        let index_re=poem.indexOf("re");
+        console.log(index_re);
+
+        let searc="when i see my fellow , i say hello";
+        let pos=searc.search("lo");
+        console.log(pos);
+
+
+        let lastindex_re=poem.lastIndexOf("re");
+        console.log()
+        let pos1=poem.charAt(15);
+        console.log(pos1)
+
+
+        let str2="create a substring";
+        let substr1=str2.slice(5);
+        let substr2=str2.slice(0,3);
+        console.log("1:",substr1);
+        console.log("2: ",substr2);
+
+
+        let hi="Hi buddy";
+        let new_hi=hi.replace("buddy","Pascal");
+        console.log(new_hi);
+
+
+        let new_hi2=hi.replace("not there","never there");
+        console.log(new_hi2);
+
+        let s3="hello hello";
+        let new_s3=s3.replace("hello","oh");
+        console.log(new_s3);
+
+        let new1=s3.replaceAll("hello","oh");
+        console.log(new1);
+
+        let cap="HI HOW ARE U ?";
+        let fixed_cap=cap.toLowerCase();
+        let first=fixed_cap.charAt(0).toUpperCase().concat(fixed_cap.slice(1));
+        console.log(first);
+
+
+        let encouragment="You are doing great,keep up the good work!";
+        let bool_start=encouragment.startsWith("You");
+        console.log(bool_start);
+
+        let bool_start2=encouragment.startWith("you");
+        console.log(bool_start2);
+
+        let bool_start3=encouragment.toLowerCase.startWith("you");
+        console.log(bool_start3);
+
+        let bool_end=encouragment.endsWith("Something else");
+        console.log(bool_end)
+        
+        </script>
+</body>
+</html>

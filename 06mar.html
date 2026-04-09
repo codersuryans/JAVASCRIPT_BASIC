@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let names=["chantal","John","Maxima","Bobbi","jaira"];
+        for(let name of names){
+            console.log(name);
+        }
+
+        let car={
+            model:"Golf",
+            make:"Volswagen",
+            year:1999,
+            color:"Black"
+        };
+        for(let props in car)
+        {
+            console.log(car[props]);
+        }
+        for(let props in car){
+            
+            console.log(props+":"+car[props])
+        }
+       let car1={
+            model:"Golf",
+            make:"Volswagen",
+            year:1999,
+            color:"Black"
+        };
+
+
+        let a1=[];
+        let count=0;
+        for(let i=0;i<10;i++){
+            a1.push(count);
+            count++;
+        }
+        console.log(a1);
+        for(let i=0;i<10;i++){
+            console.log(a1[i]);
+        }
+        for(no of a1){
+            console.log(no);
+        }
+        let b1={name:"Paracetamol 625",Mfg:"Cipla",Mrp:"25"};
+        for(pro in b1){
+            console.log(b1[pro]);
+        };
+        for(pro in b1){
+            console.log(pro);
+        }
+        let b=["parcetomol","cipla","25"];
+        for(let r in b){
+            console.log(r,b[r]);
+        }
+
+        arr=["A","B","C"]
+        for(let i in arr){
+            console.log(i,arr[i]);
+        }
+
+        let arrkeys=Object.keys(car);
+        console.log(arrkeys);
+
+        for(let key of Object.keys(car)){
+            console.log(key);
+        }
+        for(let value of Object.values(car)){
+            console.log(value);
+        }
+
+        //let arrkeys=Object.keys(car);
+        for(let i=0;i<arrkeys.length;i++){
+            console.log(arrkeys[i]+":"+car[arrkeys[i]]);
+        }
+
+        let arrentrie=Object.entries(car);
+        console.log(arrentrie);
+
+        for(const[key,value] of Object.entries(car)){
+            console.log(key+":"+value);
+        }
+
+        let car2=[
+            {
+                model:"Golf",
+                make:"Volkswagen",
+                year:1999,
+                color:"black"
+            },
+            {
+             model:"Picanto",
+                make:"Kia",
+                year:2020,
+                color:"red"   
+            }
+        ]
+        for(let i=0;i<car2.length;i++){
+            if(car2[i].year<=2020){
+                if(car2[i].color =="black"){
+                    console.log("I have found my car:",car2[i]);
+                    break;
+                }
+            }
+        }
+
+        for(let i=0;i<car2.length;i++){
+            if(car2[i].year=2020){
+                if(car2[i].color =="red"){
+                    console.log("I have found my car:",car2[i]);
+                    break;
+                }
+            }
+        }
+
+        for(let i=0;i<10;i++){
+            console.log(i);
+            if(i==4){
+                break;
+            }
+        }
+
+        for(let car of car2){
+            if(car.color!=="black"){
+                continue;
+            }
+            if(car.year>=2020){
+                console.log("we could get this one :",car);
+            }
+        }
+
+
+        let i=1;
+        while(i<50){
+            if(i%2===0){
+                continue;
+            }
+            console.log(i);
+            i++;
+        }
+
+        while(true){
+            if(superLongArray[0]!=42 && superLongArray.length>0){
+                superLongArray.shift();
+
+            }
+            else{
+                console.log("")
+            }
+        }
+
+
+        let groups=[
+            ['martin','daniel','Keith'],
+            ['margot','marina','ali'],
+            ['helan','jonah','sambikos'],
+        ];
+
+        for(let i=0;i<groups.length;i++){
+            let matches=0;
+            for(let j=0;j<groups[i].length;j++){
+                if(groups[i][j].startsWith("M")){
+                    matches++;
+                }else{
+                    continue;
+                }
+                if(matches==2){
+                    console.log("Found a group with two names starting with an M");
+                    console.log(groups[i]);
+                    break;
+                }
+            }
+        }
+        </script>
+</body>
+</html>

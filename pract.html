@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        s="s%20it%20going%3F"
+        decode=decodeURIComponent(s);
+        encode=encodeURIComponent(decode);
+       console.log(decode)
+       console.log(encode)
+       uri="http://www.basescripts.com?=Hello World";
+       encode1=encodeURIComponent(uri);
+       decode1=decodeURIComponent(uri);
+       console.log(encode1);
+       console.log(decode1); 
+
+
+       a=["Laurence","Mike ","larry","kin","joan","Laurence","Mike ","larry"]
+       function checkdup(element,index,a){
+            return a.indexOf(element) === index;
+            console.log("Element :",element,"index",index,"index of ",a.indexOf(element));
+       }
+        let filterarr=a.filter(checkdup);
+        console.log(filterarr);
+
+        </script>
+</body>
+</html>

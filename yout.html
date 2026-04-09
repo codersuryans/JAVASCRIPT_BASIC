@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Just an example</h1>
+    <div id="one" class="example">Hi!</div>
+    <div id="two" class="example">Hi!</div>
+    <div id="three" class="something">Hi!</div>
+    <script>
+        e=document.getElementById("two");
+        console.log(e);
+        console.log(document.getElementsByTagName("div"));
+        console.log(document.getElementsByTagName("div").item(1));
+         console.log(document.getElementsByTagName("div").namedItem("two"));
+          console.log(document.getElementsByTagName("h1"));
+           console.log(document.getElementsByClassName("example"));
+           console.log(document.querySelectorAll("p"));
+           console.log(document.querySelector("div"));
+           console.log(document.querySelector(".something"));
+           console.log(document.querySelectorAll("div"));
+
+    </script>
+</body>
+</html>

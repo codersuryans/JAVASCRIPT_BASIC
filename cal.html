@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+</head>
+<body>
+    <div class="cont">
+        <input type="number" name="a" id="a">Enter     the 1st number
+        <br>
+        <input type="number" name="b"id="b">Enter  the      2nd number
+        <br>
+        <pre>
+        <button class="btn-sum" onclick="sumNumbers()
+                   "> Sum</button>  <button class="btn-sum" onclick="subNumbers()
+                   "> Sub</button>    <button class="btn-sum" onclick="divNumbers()
+                   "> div</button>   <button class="btn-sum" onclick="mulNumbers()
+                   "> Multiply</button>
+                           </pre>
+                   
+            <br>
+        <textarea name="display" id="display" value="" row="10" cols="10"> </textarea>
+        </div>
+
+        
+        <script>
+function sumNumbers() {
+    const a = parseFloat(document.getElementById("a").value);
+    const b = parseFloat(document.getElementById("b").value);
+    const result = a + b;
+    document.getElementById("display").innerHTML = result;
+}
+function subNumbers() {
+    const a = parseFloat(document.getElementById("a").value);
+    const b = parseFloat(document.getElementById("b").value);
+    const result = a - b;
+    document.getElementById("display").value = result;
+}
+function divNumbers() {
+    const a = parseFloat(document.getElementById("a").value);
+    const b = parseFloat(document.getElementById("b").value);
+    const result = a/b;
+    document.getElementById("display").value = result;
+}
+
+function mulNumbers() {
+    const a = parseFloat(document.getElementById("a").value);
+    const b = parseFloat(document.getElementById("b").value);
+    const result = a*b;
+    document.getElementById("display").value = result;
+}
+
+</script>
+
+</body>
+</html>

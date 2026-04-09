@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <button onclick="stop()"> stop</button>
+    <button onclick="start()">start</button>
+    <script>
+         var colors = ["lightblue", "lightgreen", "pink", "orange", "lavender", "yellow", "red"];
+            var i=0;
+      var a= setInterval(setb,1000);
+        
+        var isstart=false;
+       function setb(){
+         
+            if(i>=colors.length)i=0;
+            document.body.style='background-color:'+colors[i];
+            i++;
+       }
+       function stop(){
+        clearInterval(a)
+        if(isstart){
+            isstart=false;
+        }
+        if(!isstart){
+            isstart=true
+        }
+       }
+
+       function start(){
+        var a= setInterval(setb,1000);
+       }
+    </script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+          let mytable=[];
+        let temp1=[];
+        let row=3;
+        let col=3;
+        let count1=0;
+        for(let i=0;i<row;i++){
+            for(let j=0;j<col;j++){
+                temp1.push(count1);
+                count1++;
+            }
+            mytable.push(temp1);
+        }
+        
+        console.table(mytable)
+        </script>
+</body>
+</html> 

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        cars=["toyota","tata"]
+        cars[-1]="you"
+        console.log(cars[-1])
+        console.log(cars)
+        cars[0]="audi"
+        console.log(cars)
+        console.log(cars.length)
+        colors=["red","black"]
+        num=[12,22,34]
+        num[5]=90
+        console.log(num.length)
+        shoppin=["Milk","Bread","Apple"]
+        console.log(shoppin.length)   
+        shoppin[1]="banans"
+        console.log(shoppin)
+        a=["ram","hari"]
+        a.push("hanuman")
+        console.log(a)
+        let ao=["circle","ranjit","asit","balram","madan"]
+        ao.splice(2,0,"tago","poan")
+        console.log(ao)
+        ao.splice(2,2,"damo","gogo")
+        console.log(ao)
+        ao.splice(2,12,"holo","koko")
+        let a4=[1,2,34]
+        let a5=[1,4,56,9]
+        let a7=a4.concat(a5)
+        console.log(a7)
+        let a9=a7.concat(34,5,7)
+        console.log(a9)
+        a9.pop()
+        a9.shift()
+        a9.splice(1,3)
+        delete a9[0]
+        arr90=[1,2,5,6]
+        let find=arr90.find((e)=>{return e===10})
+        console.log(find)
+        arr80=[2,6,7,8]
+        let findidx=arr80.indexOf(6,2)
+        console.log(findidx)
+        let animal=["rinkesh joker","dog","muku","dog"]
+        let las =animal.lastIndexOf("dog")
+        animal.sort()
+        console.log(animal)
+        animal.reverse()
+        console.log(animal)
+        animal.shift()
+        </script>
+</body>
+</html> 

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let a=[1,2,3];
+        let c=[a,a,a];
+        console.log(c[1][1])
+
+        let dog={color:"black",name:"mukul",breed:"chi", age:10,burglarbit:true,weigth:2.5};
+        console.log(dog.color)
+        console.log(dog["color"])
+        console.log(dog)
+        dog["color"]="white"
+        dog.weigth=23;
+        dog["age"]="three"
+        console.log(dog)
+        let varible="breed";
+        dog[varible]="nono";
+        varible="age";
+        console.log(dog[varible]);
+        // object in object  
+        let company={companyname:"BK PHARMA", categories:"medicine", address:{
+            plotno:"190", landmark:"near IIIT SQUARE ",Pincode:"751030", city:"bhubansware ",state:"odisha"
+        }};
+        company.address.Pincode=751003
+        company["address"]["plotno"]="109"
+        console.log(company)
+
+
+        //q1
+        let mycar={make:"tata",model:"tiago",yom:"2024" ,fuel:"ev",color:"midnplum",forsale:false};
+        let varible1="color";
+        console.log(mycar[varible1]);
+        mycar[varible1]="blue"
+        console.log(mycar[varible1]);
+        varible1="forsale";
+        mycar[varible1]=true;
+        console.log("maker :"+mycar["make"]+" model: "+mycar["model"]);
+        console.log("Forsale ????"+mycar[varible1]);
+        console.log(mycar)
+        // object in array
+        let companyn={companyname:"BK PHARMA", categories:["medicine","baby care","surgical","cosmetic","OTC","Injection"], address:{
+            plotno:"190", landmark:"near IIIT SQUARE ",Pincode:"751030", city:"bhubansware ",state:"odisha"
+        }};
+        let cat=companyn.categories[1]
+        console.log(cat);
+
+        let address=[{
+            plotno:"190", landmark:"near IIIT SQUARE ",Pincode:"751030", city:"bhubansware ",state:"odisha"
+        },{plotno:"190", landmark:"mahandi vihar ",Pincode:"750098", city:"cuttack ",state:"odisha"}]
+        let streename=address[0].landmark;
+        console.log(streename)
+        console.log(address[1].landmark);
+
+        let people={friends:[]};
+        let s1={firstname:"suryans",lastname:"mohanty",id:123};
+        let s2={firstname:"shashwat",lastname:"gaurday",id:1123}
+        let s3={firstname:"mukul",lastname:"anada",id:1233}
+        people["friends"]=[s1,s2,s3];
+        console.log(people)
+
+
+        const thelist=['laurence','svekis',true,35,null,undefined,{test:'one',score:55},['one','two']];
+      
+
+         1
+                  thelist.splice(0,1,"FIRST")
+                    thelist.splice(2,,"Middle","hello world","LAST")
+        
+         
+        </script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let max=10;
+        let gus=Math.random();
+        gus*=max;
+        gus=Math.floor(gus);
+        gus+=1;
+        console.log("The guess",gus);
+        let iscorr=false;
+        let n;
+        let count=0;
+        while(count<=10){
+            n=prompt("Enter the number b/w 1-"+max);
+            if(n===gus){
+                iscorr=true;
+                break;
+              
+            }
+            else if(n>gus){
+                console.log("Gusses is less than your choice")
+            }
+            else if(n<gus){
+                console.log("Guess is more than your value")
+            }
+            else{
+                console.log("Thank you!!")
+               
+            }
+              count++
+        }
+
+        let arr=[];
+        for(let i=0;i<100;i++){
+            arr.push(i);
+        }
+        
+        </script>
+</body>
+</html>

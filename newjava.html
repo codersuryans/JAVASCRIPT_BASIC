@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let rain=true;
+        if(rain){
+            console.log("*** Taking a umberalla when I need to go outside");
+        }
+        else{
+            console.log("** I can leave my umberall at home***");
+        }
+let age=10
+        if(age<18){
+            console.log("we are verry sorry ,but you can't get in under 18");
+        }
+        else{
+            console.log("welcome!!");
+        }
+        let hobby="dancing";
+
+        if(hobby==="coding"){
+            console.log("i love coding too");
+        }
+        else{
+            console.log("teach me !!");
+        }
+
+        let age1=10;
+        let cost=0;
+        let message;
+        if(age>=12 && age<65){
+            cost=10;
+            message="A regular ticket cost 10$"
+        }
+        else if(age<3){
+            cost=0;
+            message="acess is free under 3"
+        }
+        else if(age>=3 && age<12){
+            cost=5;
+            message="with the child discountr ,the fee is 5 $";
+        }
+        else{
+            cost=7;
+            message="Ticket price is 7$";
+        }
+
+
+        let v=true;
+        console.log(v);
+        if(v){
+            console.log("you have fever");
+        }
+        if(!v){
+            console.log("you dont have");
+        }
+
+        let a=Number(prompt("Enter age"));
+        let msg
+        if(a>=21){
+            msg="confirm enter to a venue and ability to drink alcohol";
+        }
+        else if(a>=19){
+             msg="confirm enter to a venue";
+        }
+        else{
+            msg="not allowed to entry";
+        }
+        console.log(msg);
+
+        let acess=age<18 ?"denied":"allowed";
+
+        age<18 ?console.log("no"):console.log("yes");
+        activity="Get up"
+        switch(activity){
+            case "Get up":
+                console.log("It is 6::30 am");
+                break;
+            case "breakfast":
+                console.log("It is 7 :00 am");
+                break;
+            case "Drive to  work":
+                console.log("it is 8 :00 am")   
+                break; 
+            
+            case "Lunch":
+                console.log("it is 12:00 pm")   
+                break; 
+
+            case "Drive home":
+                console.log("it is 5 :00pm")   
+                break; 
+            case "Dinner":
+                console.log("it is 6 :30 pm")   
+                break;     
+            default:
+                console.log("it is  wrong")   
+                
+        }
+
+        let id=true;
+        let mj
+        id ? mj="allow the person":mj="not allowed "
+       console.log(mj)
+
+
+       let random=Math.random();
+       random*=6;
+       random=Math.floor(random);
+       let b=prompt("Enter the string");
+        let c;
+       switch(random){
+        case 0:
+        c="Hi how are u";
+        break;
+
+        case 1:
+            c="I am switch statements";
+            break;
+        case 2:
+            c="i am in iter";
+            break;
+        case 3:
+            c="i am in the soa university";
+            break;
+         case 4:
+            c="Jay jagannath 0||0";
+        break;
+
+        case 5:
+            c="Jay hanuman ";
+            break;
+        default:
+            c="no random"    
+       }
+       console.log(b+" ,"+c)
+       let grade="a";
+       switch(grade){
+        case"F":
+        case "D":
+            console.log("You've failed");
+            break;
+            case "c":
+                case "b":
+                    console.log("You have passed ");
+                    break;
+
+                    case "a":
+                        console.log("Nice !");
+                        break;
+                    default:
+                        console.log("I don't know the grade ");
+       }
+       let ab=Number(prompt("Enter the prize b/w 0-10"));
+       console.log("My selection ",ab);
+       let pr;
+       switch(ab){
+            case 0:
+            case 1:
+              pr="you could not win "
+            break; 
+            
+            case 2:
+            case 3:
+                pr="You are runner up";
+            break;
+            
+            case 4:
+            case 5:
+                pr="You are the best runner up"
+            break;
+            
+            case 6:
+            case 7:
+                pr="3rd prize ";
+            break;
+
+            case 8:
+            case 9:
+                pr="2nd prize ";
+            break;
+            
+            case 10:
+                pr="3rd prize";
+             break;
+             
+             default:
+                pr="no input"
+       }       
+       console.log("Your result  "+pr);
+
+       let a1=Number(prompt("Enter the number"));
+       b1=90;
+       if(a1>b1){
+        console.log("The number is greater than dynamic number  ");
+       }
+       else if(a1===b1){
+        console.log("The number is equal to dynamic number ");
+       }
+       else if(a1<b1){
+        console.log("The number is less than dynamic number ");
+       }
+       else{
+        console.log("nothing");
+       }
+
+       let name=prompt("Enter the name");
+       switch(name){
+        case "suryans":
+        case "golu":
+        case "ranjit ":
+        case "mukul":
+        case "shashwat":
+            console.log("Known person");
+          break;
+            default :
+                console.log("Unknown person");
+                break;
+       }
+
+       let choice =["rock","paper","scissor"];
+        let computer=Math.random();
+       computer*=3;
+       let result;
+       computer=Math.floor(computer);
+        let user=Number(prompt("Enter the choice rock(0) paper (1) scissor(2)"));
+        if(user===computer){
+            result="tie"
+        }
+        else if(user===1 && computer===0){
+            result="you win!!";
+        }
+        else if(user===1 && computer===2){
+            result="you lose !!";
+        }
+
+        else if(user===0 && computer===2){
+             result="you win!!";
+        }
+        else if(user===0 && computer===2){
+               result="you lose !!";
+        }
+
+    else if(user===2 && computer===0){
+          result="you lose !!";
+    }
+    else if(user===2 && computer===1 ){
+        result="you win!!";
+    }
+     console.log("Computer v/s user ")
+     console.log("user input",choice[user]);
+     console.log("computer choice ", choice[computer]);
+     console.log("The result",result);
+     
+       </script> 
+</body>
+</html>

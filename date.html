@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let cdt=new Date();
+        console.log(cdt)
+
+        let now2=Date.now();
+        console.log(now2)
+
+        let milidate=new Date(1000);
+        console.log(milidate);
+
+        let stringdate= new Date("Sat Jun 05 2021 12:40:12 GMT+0200");
+        console.log(stringdate)
+
+        let specificDate=new Date(2022,1,10,12,10,15,100);
+        console.log(specificDate);
+
+        console.log("Day of the week",cdt.getDay());
+        console.log("Day of the month",cdt.getDate());
+        console.log("Month:",cdt.getMonth());
+
+        cdt.setFullYear(2026);
+        console.log(cdt);
+        cdt.setMonth(9);
+        console.log(cdt);
+
+
+        let d1=Date.parse("June 20 ,2026");
+        console.log(d1)
+
+        </script>
+</body>
+</html>

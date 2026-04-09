@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let a="suryans";
+        let b=19;
+        console.log("Name",a+"Age",b);
+        a="golu"
+        b=18
+         console.log("Name",a+"Age",b);
+         //q2
+         v1=10;
+         v2=90;
+         sum=v1+v2;
+         pro=v1*v2;
+         diff=v1-v2;
+         console.log("SUM, PRODUCT, DIFFERENCE " ,sum,pro,diff);
+         if(v1>v2){
+            console.log("FIRST IS GREATER THAN SECOUND");
+         }
+         else{
+            console.log("2nd is greater than 1st ");
+         }
+         //q3
+         let a1=[2,3,4,5];
+         console.log(a1);
+         a1.push(1);
+         console.log(a1)
+         a1[0]=9;
+         console.log(a1);
+         //q4
+         let dob={name:"Suryans ",age:"19"};
+         console.log(dob);
+         dob["city"]="Bhubansware ";
+         dob.age=18;
+         console.log(dob);
+         //q5
+         let mark=78;
+         if(mark>40){
+            if(mark>75){
+                console.log("Distintication");
+            }
+            else{
+                console.log("Pass");
+            }
+         }
+         else{
+            console.log("Fails");
+         }
+         //q6
+         for(i=1;i<=10;i++){
+            console.log(i);
+         }
+         let count=10;
+         while(count>0){
+            console.log(count);
+            count--;
+         }
+         for(i=2;i<=10;i++){
+            if(i%2==0){
+            console.log(i);
+         }
+        }
+        //q7
+        function add(a,b){
+            return a+b;
+        }
+        sum2=add(2,3);
+        console.log(sum2);
+
+        function sq(a){
+            return a*a;
+        }
+        console.log(sq(5));
+
+        //q8
+        let s="JavaScript Learning";
+        console.log(s.length);
+        console.log(s.toUpperCase());
+        sub=s.slice(11,19);
+        console.log(sub);
+       //q9
+     bo=Math.random();
+     bo*=10;
+     bo=Math.floor(bo);
+     console.log(bo);
+        //q10
+        arr=[1,2,3,4];
+        map=arr.map((x)=>x*2);
+        console.log(map);
+        fil=arr.filter((x)=>x>2);
+        console.log(fil)
+
+        st="25";
+        se=parseInt(st);
+        console.log(typeof(st));
+        se+=10;
+        console.log(st,se)
+
+        //q12
+        as="12"
+        ase=12
+        console.log(as==ase);
+        console.log(as===ase);
+        //q13
+        mar=45
+        if(mar>40){
+            if(mar>75){
+                console.log("Marks is distinction")
+            }
+            else if(mar>60){
+                console.log("Marks are First class")
+            }
+        console.log("Marks are pass")
+        }
+        else{
+            console.log("Fail")
+        }
+        
+
+    </script>
+</body>
+</html>
